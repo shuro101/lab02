@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/uwu/Documents/stan_state/spring_2026/operating_sytems/Lab02/src/user_vs_kernel_work'
+relocations:     []
+...
